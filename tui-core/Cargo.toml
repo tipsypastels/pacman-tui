@@ -1,0 +1,9 @@
+[package]
+name = "pacman-tui-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+enum-assoc.workspace = true
+enum-fun.workspace = true
+euclid.workspace = true
